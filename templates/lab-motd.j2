@@ -1,0 +1,4 @@
+Managed by Ansible
+Host: {{ inventory_hostname }}
+Operating system: {{ ansible_distribution }} {{ ansible_distribution_version }}
+Environment: {{ environment_name | default('training') }}

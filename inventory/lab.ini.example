@@ -1,0 +1,15 @@
+# Replace these example addresses with your own LAB VM addresses only.
+# Do not commit real company inventory or confidential hostnames.
+[redhat]
+rhel10 ansible_host=192.0.2.20
+
+[ubuntu]
+ubuntu ansible_host=192.0.2.30
+
+[linux:children]
+redhat
+ubuntu
+
+[linux:vars]
+ansible_user=ansible
+ansible_python_interpreter=auto_silent

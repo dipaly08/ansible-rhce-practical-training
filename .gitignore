@@ -1,0 +1,19 @@
+# Secrets and credentials
+*.pem
+*.key
+id_rsa
+id_ed25519
+vault-pass*
+.vault_password
+.env
+
+# Local inventories and overrides
+inventory/hosts.ini
+inventory/hosts.yml
+inventory/group_vars/*/vault.yml
+
+# Runtime and editor files
+*.retry
+*.swp
+*.swo
+.DS_Store
